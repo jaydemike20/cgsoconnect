@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ isset($title) ? $title . ' - Chirper' : 'Chirper' }}</title>
+    <title>{{ isset($title) ? $title . ' - CGSO' : 'Chirper' }}</title>
     <link ref="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600,700" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
@@ -29,9 +29,9 @@
             <ul class="menu menu-horizontal px-1 gap-1">
                 <li><a href="/">Home</a></li>
                 <li><a href="/about">About</a></li>
-                <li><a href="#">System</a></li>
-                <li><a href="#">Accomplishment</a></li>
-                <li><a href="#">Contact Us</a></li>
+                <li><a href="/system">System</a></li>
+                <li><a href="/accomplishment">Accomplishment</a></li>
+                <li><a href="/contactus">Contact Us</a></li>
             </ul>
         </div>
 

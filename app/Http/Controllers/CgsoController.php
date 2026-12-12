@@ -23,7 +23,28 @@ class CgsoController extends Controller
         return view('about');
     }
 
+    public function indexSystem()
+    {
+        
 
+        return view('system');
+    }
+    
+    
+    public function indexAccomplishment()
+    {
+        
+
+        return view('accomplishment');
+    }
+    
+    public function indexContactUs()
+    {
+        
+
+        return view('contact');
+    }
+    
 
     /**
      * Show the form for creating a new resource.
